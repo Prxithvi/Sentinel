@@ -2,6 +2,8 @@
 
 **AI-powered fraud detection platform for the MPLAD Scheme (MoSPI) — built for SIH26102.**
 
+![MPLAD Sentinel animated demo: fraud risk scoring, contractor collusion ring graph, SHAP explanation and audit chain](assets/demo.gif)
+
 > Detect fund diversion, ghost works, duplicate billing, and contractor collusion at scale — with explainable ML, graph-based ring detection, and a tamper-evident audit trail for legally defensible flags.
 
 ## Live demo
